@@ -40,7 +40,7 @@ Desarrollador de software enfocado en **sistemas, herramientas CLI y desarrollo 
 
 ## 🌐 Portafolio
 
-Portafolio web: **[https://bjzr.github.io/BJZR/](https://bjzr.github.io/BJZR/)**
+Portafolio web: **[https://bjzr.github.io/BJZR/](https://bjzr.github.io/bjzr/)**
 
 ---
 
