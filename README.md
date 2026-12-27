@@ -46,5 +46,5 @@ Portafolio web: **[https://bjzr.github.io/BJZR/](https://bjzr.github.io/BJZR/)**
 
 ## 📫 Contacto
 
-- GitHub: [@BJZR](https://github.com/BJZR)
+- GitHub: [@BJZR](https://github.com/bjzr)
 - Correo : bjzr.dev@gmail.com
